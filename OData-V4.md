@@ -1,4 +1,4 @@
-Changes in types 
+## Changes in types 
 - DateTime is surpassed by DateTimeOffset
 - Edm.Time is surpassed by Edm.Duration and Edm.TimeOfDay
 - Edm.Date has been added
@@ -6,3 +6,8 @@ Changes in types
 - Edm.Untyped
 - Edm.Float has been deprecated
 
+## Resources
+
+-https://github.com/SAP/openui5/blob/7672ca39cd0fdaf9e822172dd52e5d861aa0bd12/src/sap.ui.core/src/sap/ui/model/odata/ODataMetadata.js
+
+-https://github.com/SAP/openui5/tree/7672ca39cd0fdaf9e822172dd52e5d861aa0bd12/src/sap.ui.core/src/sap/ui/model/odata
