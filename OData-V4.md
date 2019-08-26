@@ -1,7 +1,7 @@
 ## Protocol
 
 * "Custom functions defined with the new CSDL element Function may be used in $filter and $orderby expressions" Is there any reason user could not do that with our client? (Test 1081, Service 902) How does it work? What can we pass? 
-* "Asynchronous Processing and Notification Callback" I think this is not mission-critical for now.
+* "Asynchronous Processing and Notification Callback," I think this is not mission-critical for now.
 * "Common Response Status Codes" More of serverside thing, isn't it?
 
 **"2.6 Requesting Data"**
@@ -18,7 +18,7 @@
 * "Actions and functions are now declared on the schema level"
 * "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
 
-# Metadada
+# Metadata
 * edmx -  edmx:Include and edmx:IncludeAnnotations
 > The edmx:Reference element contains zero or more edmx:IncludeAnnotations elements that specify the annotations to include from the target document. If no edmx:IncludeAnnotations element is specified, a client MAY ignore all annotations in the referenced document that are not explicitly used in an edm:Path expression of the referencing document.
 
@@ -34,7 +34,7 @@
 ![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
 
 ## Structural Properties
-* added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
+* added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage, it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
 
 ## Navigation Properties
 * Removed: Association, FromRole, ToRole - plugin architecture? 
@@ -62,8 +62,9 @@ What is:
     "uri": "https://services.odata.org/OData/OData.svc/Categories(0)",
     "type": "DataServiceProviderDemo.Category" 
  }, ` and why we don't have it. 
+*Request payloads in JSON do not require context URLs. It MAY be included as a base URL for relative URLs in the request payload. Response payloads SHOULD NOT contain the context URL if odata.metadata=none is requested. `"@odata.context": "http://host/service/$metadata#Customers/$entity"`
 
-* note to myself: "What the hell is @id?"
+* note to me: "What the hell is @id?"
 
 ***
 
