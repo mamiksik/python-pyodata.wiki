@@ -55,6 +55,14 @@
 * Service Document - what is it? There were few changes in its design, mostly regarding annotations. 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
+# JSON
+What is:
+ `"__metadata": { 
+    "uri": "https://services.odata.org/OData/OData.svc/Categories(0)",
+    "type": "DataServiceProviderDemo.Category" 
+ }, ` and why we don't have it. 
+
+* note to myself: "What the hell is @id?"
 
 ***
 
