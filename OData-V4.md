@@ -22,6 +22,9 @@
 
 * "Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)
 
+## Operations
+* "Actions and functions are now declared on the schema level"
+
 ## Resources
 
 * https://github.com/SAP/openui5/blob/7672ca39cd0fdaf9e822172dd52e5d861aa0bd12/src/sap.ui.core/src/sap/ui/model/odata/ODataMetadata.js
