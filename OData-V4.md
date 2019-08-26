@@ -1,11 +1,3 @@
-## Changes in types 
-- DateTime is surpassed by DateTimeOffset
-- Edm.Time is surpassed by Edm.Duration and Edm.TimeOfDay
-- Edm.Date has been added
-- Edm.GeographyPoint has been added?
-- Edm.Untyped
-- Edm.Float has been deprecated
-
 ## Protocol
 
 * "Custom functions defined with the new CSDL element Function may be used in $filter and $orderby expressions" Is there any reason user could not do that with our client? (Test 1081, Service 902) How does it work? What can we pass? 
@@ -25,6 +17,17 @@
 ## Operations
 * "Actions and functions are now declared on the schema level"
 * "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
+
+## Changes in types 
+- DateTime is surpassed by DateTimeOffset
+- Edm.Time is surpassed by Edm.Duration and Edm.TimeOfDay
+- Edm.Date has been added
+- Edm.GeographyPoint has been added?
+- Edm.Untyped
+- Edm.Float has been deprecated
+- Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
+
+* added "edm:Scale" Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2 
 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
