@@ -4,7 +4,7 @@
 * "Asynchronous Processing and Notification Callback," I think this is not mission-critical for now.
 * "Common Response Status Codes" More of serverside thing, isn't it?
 
-**"2.6 Requesting Data"**
+**Requesting Data**
 
 * "In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?
 * "$inlinecount=allpages has been shortened to $count=true." Can't see that in our client.
