@@ -31,15 +31,28 @@
 - Edm.Float has been deprecated
 - Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
 
+![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
+
 ## Structural Properties
 * added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
 
+![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image005.jpg)
+
 ## Navigation Properties
 * Removed: Association, FromRole, ToRole - plugin architecture? 
-* Added: Type(e. g. Self.Category, Collection(Self.Product)), Nullable
-* Added: Partner
+* Added: Type(e. g. Self.Category, Collection(Self.Product))
+* Added: Nullable
+* Added: Partner - bidirectional relations => tied with "Type"
+* Added: edm:ReferentialConstraint => "Does this category exest?" Sure it must, if I am using its value.
+* Added: OnDelete -> Like Doctrine 2 cascade delete
 
+##  Entity Types
+* HasStream?
 
+## Complex Types
+* Added: Navigation Properties
+
+* Service Document - what is it? There were few changes in its design, mostly regarding annotations. 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
 
