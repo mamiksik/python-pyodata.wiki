@@ -6,6 +6,7 @@
 - Edm.Untyped
 - Edm.Float has been deprecated
 
+## Protocol
 
 * "Custom functions defined with the new CSDL element Function may be used in $filter and $orderby expressions" Is there any reason user could not do that with our client? (Test 1081, Service 902) How does it work? What can we pass? 
 
