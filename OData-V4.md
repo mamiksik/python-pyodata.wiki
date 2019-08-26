@@ -26,6 +26,7 @@
 * "Actions and functions are now declared on the schema level"
 * "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
 
+* IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
 ***
 
