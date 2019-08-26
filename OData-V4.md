@@ -6,8 +6,9 @@
 - Edm.Untyped
 - Edm.Float has been deprecated
 
-
 "In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?
+
+$search has been added. Not sure what is the exact difference to the $filter. 
 
 ## Resources
 
