@@ -6,13 +6,12 @@
 - Edm.Untyped
 - Edm.Float has been deprecated
 
-"In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?
+**"2.6 Requesting Data"**
 
-"$inlinecount=allpages has been shortened to $count=true." Can't see that in our client.
-
-$search has been added. Not sure what is the exact difference to the $filter. 
-
-"Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)
+* "In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?
+* "$inlinecount=allpages has been shortened to $count=true." Can't see that in our client.
+* $search has been added. Not sure what is the exact difference to the $filter. 
+* "Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)
 
 ## Resources
 
