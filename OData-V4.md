@@ -6,6 +6,9 @@
 - Edm.Untyped
 - Edm.Float has been deprecated
 
+
+"In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?
+
 ## Resources
 
 * https://github.com/SAP/openui5/blob/7672ca39cd0fdaf9e822172dd52e5d861aa0bd12/src/sap.ui.core/src/sap/ui/model/odata/ODataMetadata.js
