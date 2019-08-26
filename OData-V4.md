@@ -6,6 +6,9 @@
 - Edm.Untyped
 - Edm.Float has been deprecated
 
+
+* "Custom functions defined with the new CSDL element Function may be used in $filter and $orderby expressions" Is there any reason user could not do that with our client? (Test 1081, Service 902) How does it work? What can we pass? 
+
 **"2.6 Requesting Data"**
 
 * "In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?
