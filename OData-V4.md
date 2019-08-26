@@ -62,6 +62,7 @@ What is:
     "uri": "https://services.odata.org/OData/OData.svc/Categories(0)",
     "type": "DataServiceProviderDemo.Category" 
  }, ` and why we don't have it. 
+
 *Request payloads in JSON do not require context URLs. It MAY be included as a base URL for relative URLs in the request payload. Response payloads SHOULD NOT contain the context URL if odata.metadata=none is requested. `"@odata.context": "http://host/service/$metadata#Customers/$entity"`
 
 * note to me: "What the hell is @id?"
