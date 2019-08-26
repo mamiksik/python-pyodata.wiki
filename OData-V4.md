@@ -26,6 +26,11 @@
 * "Actions and functions are now declared on the schema level"
 * "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
 
+
+***
+
+_Not sure if V4 is a new protocol or only purged almost everything V3 added._
+
 ## Resources
 
 * https://github.com/SAP/openui5/blob/7672ca39cd0fdaf9e822172dd52e5d861aa0bd12/src/sap.ui.core/src/sap/ui/model/odata/ODataMetadata.js
