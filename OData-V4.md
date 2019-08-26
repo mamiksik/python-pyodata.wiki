@@ -10,6 +10,7 @@
 
 $search has been added. Not sure what is the exact difference to the $filter. 
 
+"Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)
 
 ## Resources
 
