@@ -49,6 +49,9 @@ _Not sure if V4 is a new protocol or only purged almost everything V3 added._
 
 
 **Self.???????**
+http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl.html#_Toc365046571
+7      Navigation Property
+
 
 ## Resources
 
