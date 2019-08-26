@@ -18,6 +18,10 @@
 * "Actions and functions are now declared on the schema level"
 * "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
 
+# Metadada
+* edmx -  edmx:Include and edmx:IncludeAnnotations
+> The edmx:Reference element contains zero or more edmx:IncludeAnnotations elements that specify the annotations to include from the target document. If no edmx:IncludeAnnotations element is specified, a client MAY ignore all annotations in the referenced document that are not explicitly used in an edm:Path expression of the referencing document.
+
 ## Changes in types 
 - DateTime is surpassed by DateTimeOffset
 - Edm.Time is surpassed by Edm.Duration and Edm.TimeOfDay
@@ -27,13 +31,24 @@
 - Edm.Float has been deprecated
 - Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
 
-* added "edm:Scale" Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
+## Structural Properties
+* added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
+
+## Navigation Properties
+* Removed: Association, FromRole, ToRole - plugin architecture? 
+* Added: Type(e. g. Self.Category, Collection(Self.Product)), Nullable
+* Added: Partner
+
 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
+
 
 ***
 
 _Not sure if V4 is a new protocol or only purged almost everything V3 added._
+
+
+**Self.???????**
 
 ## Resources
 
