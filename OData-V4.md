@@ -27,7 +27,7 @@
 - Edm.Float has been deprecated
 - Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
 
-* added "edm:Scale" Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2 
+* added "edm:Scale" Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
