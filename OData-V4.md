@@ -36,8 +36,6 @@
 ## Structural Properties
 * added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
 
-![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image005.jpg)
-
 ## Navigation Properties
 * Removed: Association, FromRole, ToRole - plugin architecture? 
 * Added: Type(e. g. Self.Category, Collection(Self.Product))
@@ -46,8 +44,11 @@
 * Added: edm:ReferentialConstraint => "Does this category exest?" Sure it must, if I am using its value.
 * Added: OnDelete -> Like Doctrine 2 cascade delete
 
+![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image005.jpg)
+
+
 ##  Entity Types
-* HasStream?
+* HasStream? - has or not? It's bool so where do I get that stream? 
 
 ## Complex Types
 * Added: Navigation Properties
