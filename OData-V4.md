@@ -54,6 +54,9 @@
 * Added: Navigation Properties
 
 * Service Document - what is it? There were few changes in its design, mostly regarding annotations. 
+
+## EntityContainer
+*Only one Entity container is allowed now. 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
 # JSON
