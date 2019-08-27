@@ -15,7 +15,7 @@
 * ~~"Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)~~
 
 ## Operations
-* "Actions and functions are now declared on the schema level"
+* "Actions and functions are now declared on the schema level" - V2 FunctionImports
 * "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
 
 # Metadata
