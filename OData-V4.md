@@ -21,6 +21,7 @@
 # Metadata
 * edmx -  edmx:Include and edmx:IncludeAnnotations
 > The edmx:Reference element contains zero or more edmx:IncludeAnnotations elements that specify the annotations to include from the target document. If no edmx:IncludeAnnotations element is specified, a client MAY ignore all annotations in the referenced document that are not explicitly used in an edm:Path expression of the referencing document.
+* Config, if include -> what to do 
 
 ## Changes in types 
 - DateTime is surpassed by DateTimeOffset
