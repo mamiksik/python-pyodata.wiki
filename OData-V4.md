@@ -2,7 +2,7 @@
 
 * "Custom functions defined with the new CSDL element Function may be used in $filter and $orderby expressions" Is there any reason user could not do that with our client? (Test 1081, Service 902) How does it work? What can we pass? 
 * "Asynchronous Processing and Notification Callback," I think this is not mission-critical for now.
-* "Common Response Status Codes" More of serverside thing, isn't it?
+* **"Common Response Status Codes" More of serverside thing, isn't it?**
 
 **Requesting Data**
 
@@ -34,7 +34,7 @@
 ![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
 
 ## Structural Properties
-* added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage, it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. 
+* *added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage, it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. *
 
 ## Navigation Properties
 * Removed: Association, FromRole, ToRole - plugin architecture? 
@@ -48,23 +48,23 @@
 
 
 ##  Entity Types
-* HasStream? - has or not? It's bool so where do I get that stream? 
+* **HasStream? - has or not? It's bool so where do I get that stream? **
 
 ## Complex Types
 * Added: Navigation Properties
 
-* Service Document - what is it? There were few changes in its design, mostly regarding annotations. 
+* **Service Document - what is it? There were few changes in its design, mostly regarding annotations. **
 
 ## EntityContainer
 *Only one Entity container is allowed now. 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
 # JSON
-* What is:
- `"__metadata": { 
-     "uri": "https://services.odata.org/OData/OData.svc/Categories(0)",
-    "type": "DataServiceProviderDemo.Category" 
-  }, ` and why we don't have it. 
+* **What is:**
+ **`"__metadata": { **
+     **"uri": "https://services.odata.org/OData/OData.svc/Categories(0)",**
+    **"type": "DataServiceProviderDemo.Category" **
+  **}, ` and why we don't have it. **
 
 * Request payloads in JSON do not require context URLs. It MAY be included as a base URL for relative URLs in the request payload. Response payloads SHOULD NOT contain the context URL if odata.metadata=none is requested. `"@odata.context": "http://host/service/$metadata#Customers/$entity"`
 
