@@ -50,6 +50,7 @@
 
 
 ##  Entity Types
+* BaseType
 * **HasStream? - has or not? It's bool so where do I get that stream?**
 
 ## Complex Types
