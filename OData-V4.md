@@ -34,7 +34,7 @@
 ![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
 
 ## Structural Properties
-* ** added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage, it is not defined in V2. As this could apply to more attributes. We need to find out what is going on. **
+* **added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage, it is not defined in V2. As this could apply to more attributes. We need to find out what is going on.**
 
 ## Navigation Properties
 * Removed: Association, FromRole, ToRole - plugin architecture? 
@@ -48,12 +48,12 @@
 
 
 ##  Entity Types
-* **HasStream? - has or not? It's bool so where do I get that stream? **
+* **HasStream? - has or not? It's bool so where do I get that stream?**
 
 ## Complex Types
 * Added: Navigation Properties
 
-* ** Service Document - what is it? There were few changes in its design, mostly regarding annotations. **
+* **Service Document - what is it? There were few changes in its design, mostly regarding annotations.**
 
 ## EntityContainer
 *Only one Entity container is allowed now. 
