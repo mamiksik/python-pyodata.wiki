@@ -12,7 +12,7 @@
 * $expand - can be filtered
 * $levels - expansion for a specific number of levels
 
-* "Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)
+* _"Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)_
 
 ## Operations
 * "Actions and functions are now declared on the schema level"
