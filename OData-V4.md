@@ -2,7 +2,7 @@
 
 * "Custom functions defined with the new CSDL element Function may be used in $filter and $orderby expressions" Is there any reason user could not do that with our client? (Test 1081, Service 902) How does it work? What can we pass? 
 * "Asynchronous Processing and Notification Callback," I think this is not mission-critical for now.
-* **"Common Response Status Codes" More of serverside thing, isn't it?**
+* **"Common Response Status Codes" More of serverside thing, isn't it?** [1](https://github.com/SAP/python-pyodata/commit/00667d982a54063c18669582dd8eb16a9b2192f4?diff=unified)
 
 **Requesting Data**
 
