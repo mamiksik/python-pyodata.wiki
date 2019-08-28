@@ -68,6 +68,9 @@
 * Only one Entity container is allowed now. 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
+## Vocabularies and Annotations
+* There are quite a few changes to annotations, but since we hardly support them now I suggest to now bother to implement them from start and rather add the support later.  
+
 # JSON
 * **What is:**
  **`"__metadata": { **
