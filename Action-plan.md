@@ -3,7 +3,7 @@
 * **Where to storage primitive types?**
 
 2. Implement V4 parser. Shared parser implementation with V2 can be moved to mixins.
-This includes adding support for:
+This includes:
 * Function, Action and ActionImports
 * Alias attribute on all tags
 * Include -> which can contain new metadata
@@ -13,3 +13,5 @@ This includes adding support for:
 * Add navigation property to complex type -> To existing class or create a new one for v4?
 * let's not do annotations for now
 
+Stage 2. - service for V4
+1. reimplement 
