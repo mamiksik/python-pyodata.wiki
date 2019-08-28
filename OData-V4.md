@@ -56,8 +56,8 @@
 ## Complex Types
 * Added: Navigation Properties
 
-## ~~Service Document 
-* what is it? There were few changes in its design, mostly regarding annotations.~~
+## ~~Service Document~~ 
+* ~~what is it? There were few changes in its design, mostly regarding annotations.~~
 
 ## EntityContainer
 *Only one Entity container is allowed now. 
