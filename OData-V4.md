@@ -4,9 +4,9 @@
 * ~~"Asynchronous Processing and Notification Callback," I think this is not mission-critical for now.~~
 * **"Common Response Status Codes" More of serverside thing, isn't it?** [1](https://github.com/SAP/python-pyodata/commit/00667d982a54063c18669582dd8eb16a9b2192f4?diff=unified)
 
-**Requesting Data**
+### Requesting Data
 
-* ~~"In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL ~/$metadata/ with a fixed structure."?~~
+* ~~In addition to the monolithic XML metadata document services now can provide metadata as an OData service with root URL "~/$metadata/" with a fixed structure~~
 * "$inlinecount=allpages has been shortened to $count=true." Can't see that in our client.
 * $search has been added. Not sure what is the exact difference to the $filter. _V2 SAP? => search is fulltext on all values_
 * $expand - can be filtered
