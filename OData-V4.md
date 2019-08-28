@@ -39,7 +39,9 @@
 - Edm.GeographyPoint has been added?
 - Edm.Untyped
 - Edm.Float has been deprecated
+- Added Type Definitions - create a new type by inhering primitive type
 - Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
+
 
 ![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
 
