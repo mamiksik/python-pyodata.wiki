@@ -15,9 +15,9 @@
 * ~~"Use PATCH instead of PUT". I think we are already doing it. (test_update_entity)~~
 
 ## Operations
-* "Actions and functions are now declared on the schema level" - V2 FunctionImports
-* "New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests. 
-* V2 -> [optional return type](https://github.com/SAP/python-pyodata/commit/51e08e40bba73ebce34e311200f368564ba098af), V4 -> it has to have return type 
+* "Actions and functions are now declared on the schema level" **In V2 Functions were called FunctionImports, see if there are other differences**
+* ~~"New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests.~~ 
+* Remember in V2 -> [optional return type](https://github.com/SAP/python-pyodata/commit/51e08e40bba73ebce34e311200f368564ba098af), V4 -> has to have return type 
 
 # Metadata
 * edmx -  edmx:Include and edmx:IncludeAnnotations
