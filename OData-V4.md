@@ -68,7 +68,7 @@
 * Only one Entity container is allowed now. 
 * IsDefaultEntityContainer is removed. Dunno if it affects our client. 
 
-## Vocabularies and Annotations
+## [Vocabularies and Annotations](http://docs.oasis-open.org/odata/new-in-odata/v4.0/cn01/new-in-odata-v4.0-cn01.html#_Toc366145540)
 * There are quite a few changes to annotations, but since we hardly support them now I suggest to now bother to implement them from start and rather add the support later.  
 
 # JSON
