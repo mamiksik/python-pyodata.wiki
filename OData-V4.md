@@ -18,7 +18,9 @@
 * "Actions and functions are now declared on the schema level" **In V2 Functions were called FunctionImports, see if there are other differences**
 * ~~"New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests.~~ 
 * Remember in V2 -> [optional return type](https://github.com/SAP/python-pyodata/commit/51e08e40bba73ebce34e311200f368564ba098af), V4 -> has to have return type 
-* ** Functions ** -> only retreaves data. ** Actions ** -> can edit data
+* ** Functions ** -> only get data. ** Actions ** -> can edit data
+* Function are either bound to something(e. g. entity) or not. For example, unbound functions are used in queries. [See for more details](https://stackoverflow.com/questions/28955593/what-is-meaning-of-functionimport-in-odata-metadata)
+* Action and Function import means it can be called from root url 
 
 ## Schema
 * added Alias attribute
@@ -41,7 +43,11 @@
 ![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
 
 ## Structural Properties
-* **added "edm:Scale"? Attribute or not? We use this attribute in XML but according to odata webpage, it is not defined in V2. As this could apply to more attributes. We need to find out what is going on.**
+* Removed: Collation -> it seems it has been added in V3  
+* Removed: FixedLength -> it seems it has been added in V3
+* Removed: ConcurrencyMode -> it seems it has been added in V3. Replaced by Core.OptimisticConcurrencyControl?
+* Removed: StoreGeneratedPatern -> it seems it has been added in V3. Replaced by Core.Computed?
+
 
 ## Navigation Properties
 * Removed: Association, FromRole, ToRole - plugin architecture? 
@@ -57,7 +63,6 @@
 ##  Entity Types
 * BaseType
 * Key may specify Alias if so it MUST be used instead of key name in url predicate (http://host/service/Categories(EntityInfoID=1) and MUST NOT be used in querying!
-* **HasStream? - has or not? It's bool so where do I get that stream?**
 
 ## Complex Types
 * Added: Navigation Properties
