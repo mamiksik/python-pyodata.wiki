@@ -34,7 +34,7 @@
 * We should not download data for the user from the internet, therefore, config should provide the location of pre-downloaded documents otherwise an exception should rise. 
 * Config, if include -> what to do 
 
-## Changes in types 
+## Changes in types - [see](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl.html#_Toc365046582) 
 - DateTime is surpassed by DateTimeOffset
 - Edm.Time is surpassed by Edm.Duration and Edm.TimeOfDay
 - Edm.Date has been added
