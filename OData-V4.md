@@ -19,6 +19,9 @@
 * ~~"New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests.~~ 
 * Remember in V2 -> [optional return type](https://github.com/SAP/python-pyodata/commit/51e08e40bba73ebce34e311200f368564ba098af), V4 -> has to have return type 
 
+## Schema
+* added Alias attribute
+
 # Metadata
 * edmx -  edmx:Include and edmx:IncludeAnnotations
 > The edmx:Reference element contains zero or more edmx:IncludeAnnotations elements that specify the annotations to include from the target document. If no edmx:IncludeAnnotations element is specified, a client MAY ignore all annotations in the referenced document that are not explicitly used in an edm:Path expression of the referencing document.
