@@ -18,6 +18,8 @@
 * "Actions and functions are now declared on the schema level" **In V2 Functions were called FunctionImports, see if there are other differences**
 * [Good resource](https://www.odata.org/blog/actions-in-odata/)
 * ~~"New: No Redundant Keys for Dependent Entities" dunno how was it done in V2 and I can't find the answer on google nor in the tests.~~ 
+* ~~  Addressing References via /$ref, Resolving References via ~/$entity?$id, Cross-Join Queries via ~/$crossjoin~~
+* Virtual Collection ~/$all
 * Remember in V2 -> [optional return type](https://github.com/SAP/python-pyodata/commit/51e08e40bba73ebce34e311200f368564ba098af), V4 -> has to have return type 
 * **Functions** -> only get data. **Actions** -> can edit data
 * Function are either bound to something(e. g. entity) or not. For example, unbound functions are used in queries. [See for more details](https://stackoverflow.com/questions/28955593/what-is-meaning-of-functionimport-in-odata-metadata)
@@ -53,7 +55,8 @@
 
 
 ## Navigation Properties
-* Removed: Association, FromRole, ToRole - plugin architecture? 
+* Removed: Association, FromRole, ToRole - plugin architecture?
+* Added: Navigation Property Bindings -> replacment for Associations sets 
 * Added: Type(e. g. Self.Category, Collection(Self.Product))
 * Added: Nullable
 * Added: Partner - bidirectional relations => tied with "Type"
