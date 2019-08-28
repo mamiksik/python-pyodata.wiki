@@ -52,6 +52,7 @@
 
 ##  Entity Types
 * BaseType
+* Key may specify Alias if so it MUST be used instead of key name in url predicate (http://host/service/Categories(EntityInfoID=1) and MUST NOT be used in querying!
 * **HasStream? - has or not? It's bool so where do I get that stream?**
 
 ## Complex Types
