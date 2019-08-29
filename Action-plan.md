@@ -7,7 +7,7 @@ This includes:
 * Function, Action and ActionImports
 * Alias attribute on all tags
 * Include -> which can contain new metadata
-* Add support for new types and remove deprecated ones -> see [Types table](https://github.com/mamiksik/python-pyodata/wiki/OData-V4#types-table)
+* Add support for new types and remove deprecated ones -> see [Types table](https://github.com/mamiksik/python-pyodata/wiki/OData-V4#types-table) I also suggest to include this table in documentation. 
 * Notable changes will be done to Associations
 * Do not forget about EntityType -> BaseType attribute
 * Add navigation property to complex type -> To existing class or create a new one for v4?
