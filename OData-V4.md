@@ -44,7 +44,7 @@
 - Added Type Definitions - create a new type by inhering primitive type
 - Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
 
-
+### Types table
 | EDM Type                     | Included in V2 | Included in V4 |
 |------------------------------|----------------|----------------|
 | Edm.Binary                   | ✔️              | ✔️              |
