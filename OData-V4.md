@@ -45,6 +45,46 @@
 - Added "Abstract Types" - The actual type is specified at runtime in the payload using the context URL or the type annotation.
 
 
+| EDM Type                     | Included in V2 | Included in V4 |
+|------------------------------|----------------|----------------|
+| Edm.Binary                   | ✔️              | ✔️              |
+| Edm.Boolean                  | ✔️              | ✔️              |
+| Edm.Byte                     | ✔️              | ✔️              |
+| Edm.Date                     | ❌              | ✔️              |
+| Edm.DateTime                 | ✔️              | ❌              |
+| Edm.DateTimeOffset           | ✔️              | ✔️              |
+| Edm.Decimal                  | ✔️              | ✔️              |
+| Edm.Double                   | ✔️              | ✔️              |
+| Edm.Duration                 | ❌              | ✔️              |
+| Edm.Guid                     | ✔️              | ✔️              |
+| Edm.Int16                    | ✔️              | ✔️              |
+| Edm.Int32                    | ✔️              | ✔️              |
+| Edm.Int64                    | ✔️              | ✔️              |
+| Edm.SByte                    | ✔️              | ✔️              |
+| Edm.Single                   | ✔️              | ✔️              |
+| Edm.Stream                   | ❌              | ✔️              |
+| Edm.String                   | ✔️              | ✔️              |
+| Edm.TimeOfDay                | ❌              | ✔️              |
+| Edm.Time                     | ✔️              | ❌              |
+| Edm.Geography                | ❌              | ✔️              |
+| Edm.GeographyPoint           | ❌              | ✔️              |
+| Edm.GeographyLineString      | ❌              | ✔️              |
+| Edm.GeographyPolygon         | ❌              | ✔️              |
+| Edm.GeographyMultiPoint      | ❌              | ✔️              |
+| Edm.GeographyMultiLineString | ❌              | ✔️              |
+| Edm.GeographyMultiPolygon    | ❌              | ✔️              |
+| Edm.GeographyCollection      | ❌              | ✔️              |
+| Edm.Geometry                 | ❌              | ✔️              |
+| Edm.GeometryPoint            | ❌              | ✔️              |
+| Edm.GeometryLineString       | ❌              | ✔️              |
+| Edm.GeometryPolygon          | ❌              | ✔️              |
+| Edm.GeometryMultiPoint       | ❌              | ✔️              |
+| Edm.GeometryMultiLineString  | ❌              | ✔️              |
+| Edm.GeometryMultiPolygon     | ❌              | ✔️              |
+| Edm.GeometryCollection       | ❌              | ✔️              |
+
+**What about float?**
+
 ![](http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part3-csdl_files/image004.jpg)
 
 ## Structural Properties
