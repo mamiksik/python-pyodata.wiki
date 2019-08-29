@@ -1,6 +1,7 @@
 # 1. Stage - model parser
-1. Reimplement current parser to use visitor pattern. I propose to move all static methods from_etree to V2Visitor. With this name scheme <element>_from_etree. e. g. schema_from_etree. Overload get attribute to raise PyModelException(unsupported tag in _this_ version?) when unimplemented form_etree is called
-* **Where to storage primitive types?**
+1. Separate EDM classes and parser. Reimplement current parser to use visitor pattern. I propose to extract all static methods from_etree to V2Visitor and rename methods to parse. V2Visitor should follow this name scheme <element>_parse. e. g. schema_parse. Overload get attribute to raise PyModelException(unsupported tag in _this_ version?) when unimplemented parse is called. This way we can eather catch the exception and skip given tag or terminate parser. 
+
+Reimplement class Types to accept visitors on methods from_name and parse_type_name. This way we will be able to separate EDM and OData versions. 
 
 2. Implement V4 parser. Shared parser implementation with V2 can be moved to mixins.
 This includes:
