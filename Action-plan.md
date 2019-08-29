@@ -16,10 +16,7 @@ Reimplement class Types to accept visitors on methods from_name and parse_type_n
 > - static parse(visitor, etree):
 >       visitor.schema_parse(etree)
 
-> ...
-
 > schema = schema.parse(V2Visitor, etree)
-
 > schema.parse()
 
 
