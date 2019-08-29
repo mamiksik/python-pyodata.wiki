@@ -4,23 +4,23 @@
 
 Reimplement class Types to accept visitors on methods from_name and parse_type_name. This way we will be able to separate EDM and OData versions. 
 
-`class V2Visitor:`
-`- supported_types():`
-      `return ['Edm.Bool',...]`
-`- static schema_parse(etree):`
-      `...`
-      `Type.from_name(V2Visitor, 'Edm.Bool')`
-      `...`
+`class V2Visitor:
+- supported_types():
+      return ['Edm.Bool',...]
+- static schema_parse(etree):
+      ...
+      Type.from_name(V2Visitor, 'Edm.Bool')
+      ...
 
-`class Schema:`
-`- static parse(visitor, etree):`
-      `visitor.schema_parse(etree)`
+class Schema:
+- static parse(visitor, etree):
+      visitor.schema_parse(etree)
 
-`... `
+...
 
-`schema = schema.parse(V2Visitor, etree)`
+schema = schema.parse(V2Visitor, etree)
 
-`schema.parse()`
+schema.parse()`
 
 
 2. Implement V4 parser. Shared parser implementation with V2 can be moved to mixins.
