@@ -6,15 +6,15 @@ Reimplement class Types to accept visitors on methods from_name and parse_type_n
 
 ```python
 class V2Visitor:
-    static supported_types():
+    def static supported_types():
         return ['Edm.Bool',...]
-    static schema_parse(etree):
+    def static schema_parse(etree):
         ...
         Type.from_name(V2Visitor, 'Edm.Bool')
         ...
 
 class Schema:
-    static parse(visitor, etree):
+    def static parse(visitor, etree):
         visitor.schema_parse(etree)
 
 schema = schema.parse(V2Visitor, etree)
