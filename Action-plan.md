@@ -21,6 +21,14 @@ schema = schema.parse(V2ParserVisitor, etree)
 schema.parse()
 ```
 
+
+This is a UML diagram depicting current classes representing EDM tags:
+![UML - EDM](https://user-images.githubusercontent.com/6180007/64103666-062c2400-cd73-11e9-8b28-b210907d4d0c.png)
+
+yet, ValueHelperParameter and AssociationSet is missing. 
+
+
+
 2. Implement V4 parser. Shared parser implementation with V2 can be moved to mixins.
 This includes:
 * Function, Action and ActionImports
