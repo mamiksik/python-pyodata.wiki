@@ -4,18 +4,17 @@
 
 Reimplement class Types to accept visitors on methods from_name and parse_type_name. This way we will be able to separate EDM and OData versions. 
 
-![aaa](https://user-images.githubusercontent.com/6180007/64241913-e298e300-cf04-11e9-9670-9d7bb82dbe1b.png)
-![aa](https://user-images.githubusercontent.com/6180007/64241932-ea588780-cf04-11e9-90b6-db93a9ba77d8.png)
-
-
 This is a UML diagram depicting current classes representing EDM tags:
 ![UML - EDM](https://user-images.githubusercontent.com/6180007/64103666-062c2400-cd73-11e9-8b28-b210907d4d0c.png)
 
 yet, ValueHelperParameter and AssociationSet are missing. Why? (Same for AssociarionSetRole and so on) And also what does method parse on Identifier(line 156, `value.split('.')`)
 
-Let's create mixin `Visitable` which will generate a [correct call](https://github.com/faif/python-patterns/blob/master/patterns/behavioral/visitor.py) for classes that implements it. 
+Let's create mixin `EtreeMixin` which will generate a [correct call](https://github.com/faif/python-patterns/blob/master/patterns/behavioral/visitor.py) for classes that implements it. 
 
-Also, I suggest moving model.py outside V2 folder and add a new file named ODataV2ParserVisitor. This way, EDM and ODATA parsing will be clearly separated. 
+![aaa](https://user-images.githubusercontent.com/6180007/64241913-e298e300-cf04-11e9-9670-9d7bb82dbe1b.png)
+![aa](https://user-images.githubusercontent.com/6180007/64241932-ea588780-cf04-11e9-90b6-db93a9ba77d8.png)
+
+Also, I suggest moving model.py outside V2 folder and add a new file named ODataV2Visitor. This way, EDM and ODATA parsing will be clearly separated. 
 
 
 2. Implement V4 parser. Shared parser implementation with V2 can be moved to mixins.
