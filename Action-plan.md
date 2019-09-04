@@ -4,22 +4,8 @@
 
 Reimplement class Types to accept visitors on methods from_name and parse_type_name. This way we will be able to separate EDM and OData versions. 
 
-```python
-class ODataV2ParserVisitor:
-    def static supported_types():
-        return ['Edm.Bool',...]
-    def static schema_parse(etree):
-        ...
-        Type.from_name(ODataV2ParserVisitor, 'Edm.Bool')
-        ...
-
-class Schema:
-    def static parse(visitor, etree):
-        visitor.schema_parse(etree)
-
-schema = schema.parse(ODataV2ParserVisitor, etree)
-schema.parse()
-```
+![aaa](https://user-images.githubusercontent.com/6180007/64241913-e298e300-cf04-11e9-9670-9d7bb82dbe1b.png)
+![aa](https://user-images.githubusercontent.com/6180007/64241932-ea588780-cf04-11e9-90b6-db93a9ba77d8.png)
 
 
 This is a UML diagram depicting current classes representing EDM tags:
