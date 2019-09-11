@@ -19,3 +19,6 @@
 | ValueHelper            | Yes               | No                  | def from_etree(target, annotation_node):                     |
 | ValueHelperParameter   | Yes               | Yes                 | def from_etree(value_help_parameter_node):                   |
 | FunctionImport         | Yes               | Yes                 | def from_etree(function_import_node, config: Config):        |
+
+
+[Link to excel sheet](https://sap-my.sharepoint.com/:x:/p/martin_miksik/EY-7-83sk2pGoxSJgxnaxAwBsaP7rxtIOvT8OakZSDpFCg?e=brW7pS)
