@@ -150,3 +150,5 @@ http://docs.oasis-open.org/odata/odata/v4.0/cs01/part3-csdl/odata-v4.0-cs01-part
 
 * https://github.com/SAP/openui5/tree/7672ca39cd0fdaf9e822172dd52e5d861aa0bd12/src/sap.ui.core/src/sap/ui/model/odata
 * https://github.com/oasis-tcs/odata-abnf
+
+* https://geojson.org/geojson-spec.html
