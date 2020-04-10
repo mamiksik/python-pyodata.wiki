@@ -6,16 +6,16 @@
 # Group 1 - _Invalid_ operation
 ### PyODataModelError
 * Cannot replace {0} of {1} by {2}
-* {0} cannot be the type of {1}
+* ** {0} cannot be the type of {1}**
 * Cannot replace {0} of {1} to {2}
-* {0} cannot be the type of {1}
+* ** {0} cannot be the type of {1}**
 * Cannot replace {0} of {1} to {2}
-* {0} cannot be the type of {1}
+* ** {0} cannot be the type of {1}**
 * Cannot replace {0} of {1} to {2}
 
 ### RuntimeError
 * Cannot replace {0} of {1} to {2}
-* {0} cannot be the type of {1}
+* ** {0} cannot be the type of {1}**
 * Cannot replace {0} of {1} to {2}
 * Cannot replace value helper {0} of {1} by {2}
 * Cannot replace {} of {} with {}
@@ -33,8 +33,8 @@
 * Bad format: invalid list value {}
 
 ### PyODataModelError
-* Malformed value {0} for primitive Edm type. Expected format is {1}'value'
-* Malformed value {0} for primitive Edm type. Expected format is /Date(value)/
+* ** Malformed value {0} for primitive Edm type. Expected format is {1}'value'**
+* ** Malformed value {0} for primitive Edm type. Expected format is /Date(value)/**
 * Cannot decode datetime from value {}.
 * Cannot decode datetime from value {}.
 * Scale value ({}) must be less than or equal to precision value ({})
