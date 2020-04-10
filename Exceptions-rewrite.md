@@ -5,8 +5,6 @@
 
 # Group 1 - _Invalid_ operation
 ### PyODataModelError
-* Cannot access this association. An error occurred during parsing association metadata due to that annotation has been omitted.
-* Cannot access this type. An error occurred during parsing type stated in xml({self.name}) was not found, therefore it has been replaced with NullType.
 * Cannot replace {0} of {1} by {2}
 * {0} cannot be the type of {1}
 * Cannot replace {0} of {1} to {2}
@@ -66,8 +64,10 @@
 
 
 # Group 4 - KeyError
+
 ### PyODataModelError
-* Type {} does not exist in Schema{}
+* Cannot access this association. An error occurred during parsing association metadata due to that annotation has been omitted.
+* Cannot access this type. An error occurred during parsing type stated in xml({self.name}) was not found, therefore it has been replaced with NullType* Type {} does not exist in Schema{}
 * EntityType {} does not exist in Schema Namespace {}
 * EntityType {} does not exist in any Schema Namespace
 * Neither primitive types nor types parsed from service metadata contain requested type {}
