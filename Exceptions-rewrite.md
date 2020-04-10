@@ -20,7 +20,7 @@
 * Cannot replace value helper {0} of {1} by {2}
 * Cannot replace {} of {} with {}
 * Cannot replace {0} of {1} with {2}
-* {0} cannot be an annotation of {1}
+* ** {0} cannot be an annotation of {1}**
 * Cannot replace {0} of {1} with {2}
 * {0} cannot be assigned to {1}
 * Cannot replace {0} of {1} with {2} x4
