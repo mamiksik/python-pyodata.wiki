@@ -17,23 +17,23 @@
 * _Cannot replace {0} of {1} by {2}_
 * _{0} cannot be the type of {1}_
 * _Scale value ({}) must be less than or equal to precision value ({})_
-* Type {} does not exist in Schema{}
-* EntityType {} does not exist in Schema Namespace {}
-* EntityType {} does not exist in any Schema Namespace
-* Neither primitive types nor types parsed from service metadata contain requested type {}
-* EntityType {} does not exist in Schema Namespace {}
-* Property {} does not exist in {}
-* EntityType {end_role.entity_type_info.name} does not exist in Schema Namespace {end_role.entity_type_info.namespace}
-* Association {} does not exist in namespace {}
-* EntitySet {} does not exist in Schema Namespace {}
-* Role {} is not defined in association {}
-* Cannot replace {0} of {1} to {2}
-* {0} cannot be the type of {1}
-* Cannot replace {0} of {1} to {2}
-* {0} cannot be the type of {1}
-* Cannot replace {0} of {1} to {2}
-* Assigned entity set {0} differentiates from the declared {1}
-* Association {} cannot have more than 2 end roles
+* _Type {} does not exist in Schema{}_
+* _EntityType {} does not exist in Schema Namespace {}_
+* _EntityType {} does not exist in any Schema Namespace_
+* _Neither primitive types nor types parsed from service metadata contain requested type {}_
+* _EntityType {} does not exist in Schema Namespace {}_
+* _Property {} does not exist in {}_
+* _EntityType {end_role.entity_type_info.name} does not exist in Schema Namespace {end_role.entity_type_info.namespace}_
+* _Association {} does not exist in namespace {}_
+* _EntitySet {} does not exist in Schema Namespace {}_
+* __Role {} is not defined in association {}__
+* _Cannot replace {0} of {1} to {2}_
+* _{0} cannot be the type of {1}_
+* _Cannot replace {0} of {1} to {2}_
+* _{0} cannot be the type of {1}_
+* _Cannot replace {0} of {1} to {2}_
+* _Assigned entity set {0} differentiates from the declared {1}_
+* _Association {} cannot have more than 2 end roles_
 
 # RuntimeError
 * Role {} was not defined in association {}
