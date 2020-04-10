@@ -29,12 +29,12 @@
 ### PyODataException
 * Cannot encode value {} without complex type information
 * Cannot decode value {} without complex type information
-* Bad format: invalid list value {}
-* Bad format: invalid list value {}
+* ** Bad format: invalid list value {}** 
+* ** Bad format: invalid list value {}** 
 
 ### PyODataModelError
-* ** Malformed value {0} for primitive Edm type. Expected format is {1}'value'**
-* ** Malformed value {0} for primitive Edm type. Expected format is /Date(value)/**
+* Malformed value {0} for primitive Edm type. Expected format is {1}'value'
+* Malformed value {0} for primitive Edm type. Expected format is /Date(value)/
 * Cannot decode datetime from value {}.
 * Cannot decode datetime from value {}.
 * Scale value ({}) must be less than or equal to precision value ({})
