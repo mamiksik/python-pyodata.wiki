@@ -36,6 +36,36 @@
 * Association {} cannot have more than 2 end roles
 
 # RuntimeError
+* Role {} was not defined in association {}
+* Role {} was not defined in association {}
+* Entity Set {annotation.collection_path} for {annotation} does not exist
+* Target Type {annotation.proprty_entity_type_name} of {annotation} does not exist
+* Target Property {annotation.proprty_name} of {vh_type} as defined in {annotation} does not exist
+* Cannot replace {0} of {1} to {2}
+* {0} cannot be the type of {1}
+* Cannot replace {0} of {1} to {2}
+* The attribute sap:text of {1} is set to non existing Property \'{0}\'
+* Cannot replace value helper {0} of {1} by {2}
+* Referential constraint must contain exactly one principal element
+* Principal role name was not specified
+* In role {} should be at least one principal property defined
+* Referential constraint must contain exactly one dependent element
+* Dependent role name was not specified
+* End type is not specified in the association {}
+* Association {} does not have two end roles
+* In association {} is defined more than one referential constraint
+* Cannot replace {} of {} with {}
+* Cannot replace {0} of {1} with {2}
+* {0} cannot be an annotation of {1}
+* {0} of {1} points to an non existing LocalDataProperty {2} of {3}
+* Cannot replace {0} of {1} with {2}
+* {0} cannot be assigned to {1}
+* {0} of {1} points to an non existing ValueListProperty {2} of {3}
+* Cannot replace {0} of {1} with {2}
+* Cannot replace {0} of {1} with {2}
+* Cannot replace {0} of {1} with {2}
+* Cannot replace {0} of {1} with {2}
+* {0} cannot be the type of {1}
 
 # KeyError
 
