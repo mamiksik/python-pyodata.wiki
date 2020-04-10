@@ -68,5 +68,10 @@
 * {0} cannot be the type of {1}
 
 # KeyError
+There is no Schema Namespace {}
+ComplexType {} does not exist in Schema Namespace {}
+ComplexType {} does not exist in any Schema Namespace
+EnumType {type_name} does not exist in Schema Namespace {namespace}
+EnumType {type_name} does not exist in any Schema Namespace
 
 # TypeError
