@@ -1,22 +1,22 @@
 # PyODataException
-* Cannot encode value {} without complex type information
-* Cannot decode value {} without complex type information
-* Bad format: invalid list value {}
-* Bad format: invalid list value {}
+* _Cannot encode value {} without complex type information_
+* _Cannot decode value {} without complex type information_
+* _Bad format: invalid list value {}_
+* _Bad format: invalid list value {}_
 * EnumType {self} has no member {item}
 * EnumType {self} has no member with value {item}
 
 # PyODataModelError
-* Cannot access this association. An error occurred during parsing association metadata due to that annotation has been omitted.
-* Cannot access this type. An error occurred during parsing type stated in xml({self.name}) was not found, therefore it has been replaced with NullType.
-* Malformed value {0} for primitive Edm type. Expected format is {1}'value'
-* Cannot convert value of type {} to literal. Datetime format is required.
-* Malformed value {0} for primitive Edm type. Expected format is /Date(value)/
-* Cannot decode datetime from value {}.
-* Cannot decode datetime from value {}.
-* Cannot replace {0} of {1} by {2}
-* {0} cannot be the type of {1}
-* Scale value ({}) must be less than or equal to precision value ({})
+* _Cannot access this association. An error occurred during parsing association metadata due to that annotation has been omitted._
+* _Cannot access this type. An error occurred during parsing type stated in xml({self.name}) was not found, therefore it has been replaced with NullType._
+* _Malformed value {0} for primitive Edm type. Expected format is {1}'value'_
+* _Cannot convert value of type {} to literal. Datetime format is required._
+* _Malformed value {0} for primitive Edm type. Expected format is /Date(value)/_
+*_ Cannot decode datetime from value {}._
+* _Cannot decode datetime from value {}._
+* _Cannot replace {0} of {1} by {2}_
+* _{0} cannot be the type of {1}_
+* _Scale value ({}) must be less than or equal to precision value ({})_
 * Type {} does not exist in Schema{}
 * EntityType {} does not exist in Schema Namespace {}
 * EntityType {} does not exist in any Schema Namespace
