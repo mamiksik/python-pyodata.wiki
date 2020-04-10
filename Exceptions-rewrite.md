@@ -1,5 +1,7 @@
 * Assigned entity set {0} differentiates from the declared {1}
 * {0} cannot be the type of {1}
+* Not a bool attribute: {0} = {1}
+* Expected bytes or str type on metadata_xml, got : {0}
 
 # Group 1 - _Invalid_ operation
 ### PyODataModelError
@@ -49,6 +51,15 @@
 *  Association {} does not have two end roles
 *  In association {} is defined more than one referential constraint
 
+### KeyError
+* {0} already has property {1}
+* {0} already has navigation property {1}
+* Association {} has no End with Role {}
+* Association set {} has no End with Role {}
+* Association set {} has no End with Entity Set {}
+* {0} has no local property {1}
+* {0} has no list property {1}
+
 # Group 3 - type error:
 ### PyODataModelError
 * Cannot convert value of type {} to literal. Datetime format is required.
@@ -76,3 +87,18 @@
 * The attribute sap:text of {1} is set to non existing Property \'{0}\'
 * {0} of {1} points to an non existing LocalDataProperty {2} of {3}
 * {0} of {1} points to an non existing ValueListProperty {2} of {3}
+
+### KeyError
+* There is no Schema Namespace {}
+* ComplexType {} does not exist in Schema Namespace {}
+* ComplexType {} does not exist in any Schema Namespace
+* EnumType {type_name} does not exist in Schema Namespace {namespace}
+* EnumType {type_name} does not exist in any Schema Namespace
+* EntitySet {} does not exist in Schema Namespace {}
+* EntitySet {} does not exist in any Schema Namespace
+* FunctionImport {} does not exist in Schema Namespace {}
+* FunctionImport {} does not exist in any Schema Namespace
+* Association {} does not exist in namespace {}
+* Association Set for Association {} does not exist in Schema Namespace {}
+* Association Set for Association {} does not exist in any Schema Namespace
+* Association set {} does not exist in namespace {}
