@@ -73,5 +73,15 @@ ComplexType {} does not exist in Schema Namespace {}
 ComplexType {} does not exist in any Schema Namespace
 EnumType {type_name} does not exist in Schema Namespace {namespace}
 EnumType {type_name} does not exist in any Schema Namespace
+EntitySet {} does not exist in Schema Namespace {}
+EntitySet {} does not exist in any Schema Namespace
+FunctionImport {} does not exist in Schema Namespace {}
+FunctionImport {} does not exist in any Schema Namespace
+Association {} does not exist in namespace {}
+Association Set for Association {} does not exist in Schema Namespace {}
+Association Set for Association {} does not exist in any Schema Namespace
+Association set {} does not exist in namespace {}
+{0} already has property {1}
+{0} already has navigation property {1}
 
 # TypeError
