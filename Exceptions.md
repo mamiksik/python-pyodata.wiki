@@ -68,27 +68,27 @@
 * {0} cannot be the type of {1}
 
 # KeyError
-There is no Schema Namespace {}
-ComplexType {} does not exist in Schema Namespace {}
-ComplexType {} does not exist in any Schema Namespace
-EnumType {type_name} does not exist in Schema Namespace {namespace}
-EnumType {type_name} does not exist in any Schema Namespace
-EntitySet {} does not exist in Schema Namespace {}
-EntitySet {} does not exist in any Schema Namespace
-FunctionImport {} does not exist in Schema Namespace {}
-FunctionImport {} does not exist in any Schema Namespace
-Association {} does not exist in namespace {}
-Association Set for Association {} does not exist in Schema Namespace {}
-Association Set for Association {} does not exist in any Schema Namespace
-Association set {} does not exist in namespace {}
-{0} already has property {1}
-{0} already has navigation property {1}
-Association {} has no End with Role {}
-Association set {} has no End with Role {}
-Association set {} has no End with Entity Set {}
-{0} has no local property {1}
-{0} has no list property {1}
+* There is no Schema Namespace {}
+* ComplexType {} does not exist in Schema Namespace {}
+* ComplexType {} does not exist in any Schema Namespace
+* EnumType {type_name} does not exist in Schema Namespace {namespace}
+* EnumType {type_name} does not exist in any Schema Namespace
+* EntitySet {} does not exist in Schema Namespace {}
+* EntitySet {} does not exist in any Schema Namespace
+* FunctionImport {} does not exist in Schema Namespace {}
+* FunctionImport {} does not exist in any Schema Namespace
+* Association {} does not exist in namespace {}
+* Association Set for Association {} does not exist in Schema Namespace {}
+* Association Set for Association {} does not exist in any Schema Namespace
+* Association set {} does not exist in namespace {}
+* {0} already has property {1}
+* {0} already has navigation property {1}
+* Association {} has no End with Role {}
+* Association set {} has no End with Role {}
+* Association set {} has no End with Entity Set {}
+* {0} has no local property {1}
+* {0} has no list property {1}
 
 # TypeError
-Not a bool attribute: {0} = {1}
-Expected bytes or str type on metadata_xml, got : {0}
+* Not a bool attribute: {0} = {1}
+* Expected bytes or str type on metadata_xml, got : {0}
