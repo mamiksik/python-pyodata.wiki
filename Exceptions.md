@@ -90,3 +90,5 @@ Association set {} has no End with Entity Set {}
 {0} has no list property {1}
 
 # TypeError
+Not a bool attribute: {0} = {1}
+Expected bytes or str type on metadata_xml, got : {0}
