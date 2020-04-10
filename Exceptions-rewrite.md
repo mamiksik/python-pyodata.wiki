@@ -52,11 +52,11 @@
 ### KeyError
 * {0} already has property {1}
 * {0} already has navigation property {1}
-* Association {} has no End with Role {}
-* Association set {} has no End with Role {}
-* Association set {} has no End with Entity Set {}
-* {0} has no local property {1}
-* {0} has no list property {1}
+*_ Association {} has no End with Role {}_
+* Association set {} has no End with Role {}?
+* Association set {} has no End with Entity Set {}?
+* {0} has no local property {1}?
+* {0} has no list property {1}?
 
 # Group 3 - type error:
 ### PyODataModelError
